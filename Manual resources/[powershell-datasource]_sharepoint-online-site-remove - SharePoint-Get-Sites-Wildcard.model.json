@@ -1,6 +1,6 @@
 [
     {
-        "key":  "GroupId",
+        "key":  "SiteId",
         "type":  0
     },
     {
@@ -8,7 +8,7 @@
         "type":  0
     },
     {
-        "key":  "SiteId",
+        "key":  "Site",
         "type":  0
     },
     {
@@ -16,11 +16,11 @@
         "type":  0
     },
     {
-        "key":  "DisplayName",
+        "key":  "GroupId",
         "type":  0
     },
     {
-        "key":  "Site",
+        "key":  "DisplayName",
         "type":  0
     }
 ]

@@ -1,11 +1,14 @@
 [
     {
         "templateOptions":  {
-
+                                "title":  "**Beware that removing a site, is actually deleting a M365 group. Everything associated with the group is deleted as well!**",
+                                "titleField":  "",
+                                "bannerType":  "Warning",
+                                "useBody":  true
                             },
-        "type":  "markdown",
-        "summaryVisibility":  "Hide element",
-        "body":  "**Beware that removing a site, is actually deleting a M365 group. Everything associated with the group is deleted as well!**",
+        "type":  "textbanner",
+        "summaryVisibility":  "Show",
+        "body":  "SharePoint site is automatically sent to the SharePoint Deleted sites bin within a few hours (typically up to 24 hours)",
         "requiresTemplateOptions":  false,
         "requiresKey":  false,
         "requiresDataSource":  false
@@ -68,7 +71,8 @@
                                                                    }
                                                      },
                                 "useFilter":  true,
-                                "useDefault":  false
+                                "useDefault":  false,
+                                "allowCsvDownload":  true
                             },
         "type":  "grid",
         "summaryVisibility":  "Show",
