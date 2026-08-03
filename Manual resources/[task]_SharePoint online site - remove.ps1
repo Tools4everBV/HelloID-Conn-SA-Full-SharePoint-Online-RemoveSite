@@ -217,7 +217,7 @@ try{
     Write-Information "Successfully deleted Site [$sitedisplayname] with url [$siteurl]."
     $Log = @{
         Action            = "DeleteResource" # optional. ENUM (undefined = default) 
-        System            = "AzureActiveDirectory" # optional (free format text) 
+        System            = "EntraID" # optional (free format text) 
         Message           = "Successfully deleted site [$sitedisplayname] with description [$siteurl]." # required (free format text) 
         IsError           = $false # optional. Elastic reporting purposes only. (default = $false. $true = Executed action returned an error) 
         TargetDisplayName = $sitename # optional (free format text)
@@ -244,8 +244,8 @@ catch {
         System            = "EntraID" # optional (free format text) 
         Message           = $auditMessage # required (free format text) 
         IsError           = $true # optional. Elastic reporting purposes only. (default = $false. $true = Executed action returned an error) 
-        TargetDisplayName = $displayName # optional (free format text) 
-        TargetIdentifier  = $($newGroup.id) # optional (free format text) 
+        TargetDisplayName = $sitedisplayname # optional (free format text) 
+        TargetIdentifier  = $siteid # optional (free format text) 
     }
     
     Write-Information -Tags "Audit" -MessageData $log

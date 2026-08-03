@@ -55,13 +55,17 @@ The following global variables must be configured in HelloID when importing and 
 
 The following Microsoft Graph API endpoints are used by the connector:
 
-| Endpoint     | Description |
-| ------------ | ----------- |
-| /v1.0/groups | List groups |
+| Endpoint              | Description        |
+| --------------------- | ------------------ |
+| /v1.0/groups          | List groups        |
+| /v1.0/groups/{id}     | Delete group       |
+| /v1.0/groups/{id}/sites/root | Get SharePoint site for group |
 
 ### API documentation
 
 - [List groups](https://learn.microsoft.com/en-us/graph/api/group-list)
+- [Delete group](https://learn.microsoft.com/en-us/graph/api/group-delete)
+- [Get site](https://learn.microsoft.com/en-us/graph/api/site-get)
 
 ## Getting help
 
